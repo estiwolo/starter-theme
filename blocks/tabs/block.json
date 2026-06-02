@@ -1,0 +1,25 @@
+{
+	"name": "acf/tabs",
+	"title": "Tabs",
+	"description": "Tabbed content panels.",
+	"category": "hct-theme",
+	"icon": "index-card",
+	"keywords": [ "tabs", "panels", "content" ],
+	"apiVersion": 3,
+	"acf": {
+		"blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true
+		}
+	},
+	"style": "file:./tabs.css",
+	"script": "file:./tabs.js"
+}

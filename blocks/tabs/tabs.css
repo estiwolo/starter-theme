@@ -1,0 +1,34 @@
+.tabs-block {
+	margin-block: var(--wp--preset--spacing--medium);
+}
+
+.tabs-block__heading {
+	margin: 0 0 var(--wp--preset--spacing--small);
+}
+
+.tabs-block__nav {
+	border-bottom: 1px solid currentColor;
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5rem;
+}
+
+.tabs-block__tab {
+	background: transparent;
+	border: 1px solid currentColor;
+	border-bottom: 0;
+	color: inherit;
+	cursor: pointer;
+	font: inherit;
+	font-weight: 700;
+	padding: 1rem 1.5rem;
+}
+
+.tabs-block__tab[aria-selected="true"] {
+	background: currentColor;
+	color: var(--wp--preset--color--white);
+}
+
+.tabs-block__panel {
+	padding-block: var(--wp--preset--spacing--small);
+}

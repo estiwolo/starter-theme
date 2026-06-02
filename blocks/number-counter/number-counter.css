@@ -1,0 +1,27 @@
+.number-counter {
+	margin-block: var(--wp--preset--spacing--medium);
+}
+
+.number-counter__heading {
+	margin: 0 0 var(--wp--preset--spacing--small);
+}
+
+.number-counter__items {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--small);
+}
+
+.number-counter__item {
+	flex: 1 1 18rem;
+}
+
+.number-counter__value {
+	font-size: var(--wp--preset--font-size--32);
+	font-weight: 500;
+	line-height: 1.15;
+}
+
+.number-counter__label {
+	margin-top: 1rem;
+}

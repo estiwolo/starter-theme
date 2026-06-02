@@ -1,0 +1,25 @@
+{
+	"name": "acf/faq-accordion",
+	"title": "FAQ / Accordion",
+	"description": "A reusable FAQ accordion.",
+	"category": "hct-theme",
+	"icon": "editor-help",
+	"keywords": [ "faq", "accordion", "questions" ],
+	"apiVersion": 3,
+	"acf": {
+		"blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": false,
+			"background": true,
+			"link": false
+		}
+	},
+	"style": "file:./faq-accordion.css",
+	"script": "file:./faq-accordion.js"
+}

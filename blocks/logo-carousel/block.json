@@ -1,0 +1,24 @@
+{
+	"name": "acf/logo-carousel",
+	"title": "Logo Carousel",
+	"description": "A row of client, partner, or publication logos.",
+	"category": "hct-theme",
+	"icon": "images-alt2",
+	"keywords": [ "logo", "carousel", "partners" ],
+	"apiVersion": 3,
+	"acf": {
+		"blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": false
+		}
+	},
+	"style": "file:./logo-carousel.css"
+}

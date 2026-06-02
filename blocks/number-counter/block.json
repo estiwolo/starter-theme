@@ -1,0 +1,25 @@
+{
+	"name": "acf/number-counter",
+	"title": "Number Counter",
+	"description": "Stats or numbers with optional count-up animation.",
+	"category": "hct-theme",
+	"icon": "performance",
+	"keywords": [ "number", "counter", "stats" ],
+	"apiVersion": 3,
+	"acf": {
+		"blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": false
+		}
+	},
+	"style": "file:./number-counter.css",
+	"script": "file:./number-counter.js"
+}

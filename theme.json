@@ -1,0 +1,175 @@
+{
+    "version": 2,
+    "settings": {
+		"layout": {
+           "contentSize": "1200px",
+           "wideSize": "900px"
+        },
+		
+		"spacing": {
+            "margin": false,
+            "padding": false,
+            "blockGap": true,
+            "units": [ "px", "em", "rem", "vh", "vw" ],
+		  	"spacingScale": {
+				"steps": 0
+			},
+		   "spacingSizes": [
+				{
+				"size": "3rem",
+				"slug": "small",
+				"name": "Small"
+				},
+				{
+				"size": "clamp(3rem, 5vw, 4rem)",
+				"slug": "medium",
+				"name": "Medium"
+				},
+				{
+				"size": "clamp(3.5rem, 8vw, 7rem)",
+				"slug": "large",
+				"name": "Large"
+				},
+				{
+				"size": "clamp(6rem, 8vw, 16rem)",
+				"slug": "xlarge",
+				"name": "X-Large"
+				}
+			]
+        },			
+	   
+	   "border": {
+            "radius": true,
+            "color": true,
+            "style": false,
+            "width": true
+        },
+		
+        "color": {
+			"link": true,
+            "palette": [
+                {
+                    "name": "Black",
+                    "slug": "black",
+                    "color": "#000"
+                },
+                {
+                    "name": "White",
+                    "slug": "white",
+                    "color": "#ffffff"
+                }
+            ],
+			
+			"gradients": [
+                {
+                    "slug": "black-white",
+                    "gradient": "linear-gradient(90deg, #000 60%, #fff 40%)",
+                    "name": "Black - White"
+                }
+            ],
+			"defaultPalette": false
+        },
+		
+		"typography": {	
+
+			"fontFamilies": [
+				{
+					"fontFamily": "SANS FONT, 'Segoe UI', Roboto, Helvetica Neue, Arial, sans-serif",
+					"slug": "main",
+					"name": "FONT NAME"
+				},
+				{
+					"fontFamily": "SERIF FONT, Georgia, Cambria, serif",
+					"slug": "secondary",
+					"name": "FONT NAME"
+				}
+			],
+		
+            "fontSizes": [
+				{
+                    "slug": "14",
+                    "size": "1.4rem",
+                    "name": "14"
+                },
+				{
+                    "slug": "16",
+                    "size": "1.6rem",
+                    "name": "16"
+                },
+				{
+                    "slug": "18",
+                    "size": "1.8rem",
+                    "name": "18"
+                },
+                {
+                    "slug": "20",
+                    "size": "2rem",
+                    "name": "20"
+                },
+				{
+                    "slug": "32",
+                    "size": "clamp(2.5rem, 4vw, 3.2rem)",
+                    "name": "32"
+                },
+				{
+                    "slug": "56",
+                    "size": "clamp(4rem, 5vw, 5.6rem)",
+                    "name": "56"
+                },
+				{
+                    "slug": "88",
+                    "size": "clamp(4.6rem, 6vw, 8.8rem)",
+                    "name": "88"
+                }
+            ]
+        },
+		
+		"blocks": {
+			
+			
+            "core/button": {
+				"border": {
+                    "radius": false
+                },
+				"color": {
+						"background": false
+				}	
+			},			
+			
+			"core/columns": {
+					"spacing": {
+						"blockGap": true,
+						"units": [ "px", "rem", "%" ]
+					}	
+			},			
+			
+			"core/column": {
+					"border": {
+						"radius": true
+					},
+					
+					"spacing": {
+						"margin": false,
+						"padding": true,
+						"blockGap": null,
+						"units": [ "px", "rem", "%" ]
+					}	
+			},
+			
+			"core/group": {
+					"border": {
+						"color": true
+					},
+					"spacing": {
+						"margin": false,
+						"padding": true,
+						"blockGap": true,
+						"units": [ "px", "rem", "%"  ]
+					}	
+			}
+			
+			
+        }
+
+    }
+}

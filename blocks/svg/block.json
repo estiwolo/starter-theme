@@ -1,0 +1,30 @@
+{
+    "name": "acf/svg-img",
+    "title": "SVG Image",
+    "description": "Add SVG code for image",
+    "script": "",
+    "category": "hct-theme",
+    "icon": "embed-photo",
+    "apiVersion": 3,
+    "keywords": [],
+    "acf": {
+        "mode": "preview",
+        "blockVersion": 3,
+	    "renderTemplate": "render.php"
+    },
+    "styles": [],
+    "supports": {
+        "align": true,
+        "anchor": false,
+        "alignContent": false,
+        "color": {
+            "text": false,
+            "background": true,
+            "link": false
+        },
+        "alignText": false,
+        "fullHeight": false
+    },
+    "attributes": {
+    }
+}

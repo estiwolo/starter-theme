@@ -1,0 +1,7 @@
+.block-template {
+	margin-block: var(--wp--preset--spacing--medium);
+}
+
+.block-template__heading {
+	margin: 0 0 var(--wp--preset--spacing--small);
+}

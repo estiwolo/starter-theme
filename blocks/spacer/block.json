@@ -1,0 +1,31 @@
+{
+    "name": "acf/spacer",
+    "title": "Spacer",
+    "description": "Custom spacer with automatic sizing",
+	"style": "",
+    "script": "",
+    "category": "hct-theme",
+    "icon": "editor-expand",
+    "apiVersion": 3,
+    "keywords": [ "spacer", "separator" ],
+    "acf": {
+        "mode": "preview",
+        "blockVersion": 3,
+		"renderTemplate": "render.php"
+    },
+    "styles": [],
+    "supports": {
+        "align": false,
+        "anchor": true,
+        "alignContent": false,
+        "color": {
+            "text": false,
+            "background": false,
+            "link": false
+        },
+        "alignText": false,
+        "fullHeight": false
+    },
+    "attributes": {
+    }
+}

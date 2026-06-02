@@ -1,0 +1,26 @@
+{
+	"name": "acf/block-template",
+	"title": "Block Template",
+	"description": "Template for creating a new ACF block.",
+	"category": "hct-theme",
+	"icon": "block-default",
+	"keywords": [ "template" ],
+	"apiVersion": 3,
+	"acf": {
+		"blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php",
+		"autoInlineEditing": true
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true
+		}
+	},
+	"style": "file:./block-template.css",
+	"script": "file:./block-template.js"
+}

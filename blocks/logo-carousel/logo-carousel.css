@@ -1,0 +1,46 @@
+.logo-carousel {
+	margin-block: var(--wp--preset--spacing--medium);
+	overflow: hidden;
+}
+
+.logo-carousel__slider {
+	overflow: hidden;
+	width: 100%;
+}
+
+.logo-carousel__items {
+	align-items: center;
+	transition-timing-function: linear;
+}
+
+.logo-carousel__item {
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	min-height: 10rem;
+}
+
+.logo-carousel__item img {
+	display: block;
+	height: auto;
+	max-height: 8rem;
+	max-width: 100%;
+	width: auto;
+}
+
+.acf-block-preview .logo-carousel,
+.acf-block-preview .logo-carousel__slider {
+	overflow: visible;
+}
+
+.acf-block-preview .logo-carousel__items {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--small);
+	transform: none !important;
+}
+
+.acf-block-preview .logo-carousel__item {
+	flex: 0 1 12rem;
+	min-height: 8rem;
+}

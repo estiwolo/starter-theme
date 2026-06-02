@@ -1,0 +1,24 @@
+{
+	"name": "acf/testimonials",
+	"title": "Testimonials",
+	"description": "A reusable testimonials block.",
+	"category": "hct-theme",
+	"icon": "format-quote",
+	"keywords": [ "testimonial", "quote", "review" ],
+	"apiVersion": 3,
+	"acf": {
+		"blockVersion": 3,
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": false
+		}
+	},
+	"style": "file:./testimonials.css"
+}
