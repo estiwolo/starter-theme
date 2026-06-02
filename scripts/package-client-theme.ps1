@@ -25,6 +25,9 @@ $buildDir = Join-Path $distDir $ThemeSlug
 $zipPath = Join-Path $distDir "$ThemeSlug.zip"
 
 if (Test-Path $buildDir) {
+	Get-ChildItem -LiteralPath $buildDir -Recurse -Force -ErrorAction SilentlyContinue | ForEach-Object {
+		$_.Attributes = 'Normal'
+	}
 	Remove-Item -LiteralPath $buildDir -Recurse -Force
 }
 
@@ -55,6 +58,7 @@ Set-Content -LiteralPath $editorStylePath -Value $editorStyle -NoNewline
 
 $functionsPath = Join-Path $buildDir "functions.php"
 $functions = Get-Content -LiteralPath $functionsPath -Raw
+$functions = $functions -replace "\*\s*THEME NAME\s*", "* $ThemeName"
 $functions = $functions -replace "define\(\s*'CHILD_THEME_NAME'\s*,\s*'[^']*'\s*\);", "define( 'CHILD_THEME_NAME', '$ThemeName' );"
 Set-Content -LiteralPath $functionsPath -Value $functions -NoNewline
 

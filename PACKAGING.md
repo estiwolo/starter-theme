@@ -23,6 +23,7 @@ Upload `dist/kollel-theme.zip` to WordPress.
 
 - Theme folder name.
 - `Theme Name` in `style.css`.
+- Theme name comment at the top of `functions.php`.
 - `CHILD_THEME_NAME` in `functions.php`.
 - `@import "/wp-content/themes/.../css/global.css";` in `css/editor-style.css`.
 
