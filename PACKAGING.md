@@ -23,10 +23,12 @@ Upload `dist/kollel-theme.zip` to WordPress.
 
 - Theme folder name.
 - `Theme Name` in `style.css`.
-- `Author` in `style.css`.
 - `CHILD_THEME_NAME` in `functions.php`.
-- `CHILD_THEME_URL` in `functions.php`.
 - `@import "/wp-content/themes/.../css/global.css";` in `css/editor-style.css`.
+
+The script does not change the author. The author stays `Esti Wolo`.
+
+The script does not change `CHILD_THEME_URL`. Update that manually per client site if you want it set.
 
 ## Slug
 

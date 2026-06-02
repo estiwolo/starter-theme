@@ -2,9 +2,7 @@ param(
 	[Parameter(Mandatory = $true)]
 	[string]$ThemeName,
 
-	[string]$ThemeSlug = "",
-
-	[string]$Author = "Esti Wolo"
+	[string]$ThemeSlug = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -48,7 +46,6 @@ Get-ChildItem -LiteralPath $themeRoot -Force | Where-Object {
 $stylePath = Join-Path $buildDir "style.css"
 $style = Get-Content -LiteralPath $stylePath -Raw
 $style = $style -replace "Theme Name:\s*.*", "Theme Name: $ThemeName"
-$style = $style -replace "Author:\s*.*", "Author: $Author"
 Set-Content -LiteralPath $stylePath -Value $style -NoNewline
 
 $editorStylePath = Join-Path $buildDir "css\editor-style.css"
@@ -59,7 +56,6 @@ Set-Content -LiteralPath $editorStylePath -Value $editorStyle -NoNewline
 $functionsPath = Join-Path $buildDir "functions.php"
 $functions = Get-Content -LiteralPath $functionsPath -Raw
 $functions = $functions -replace "define\(\s*'CHILD_THEME_NAME'\s*,\s*'[^']*'\s*\);", "define( 'CHILD_THEME_NAME', '$ThemeName' );"
-$functions = $functions -replace "define\(\s*'CHILD_THEME_URL'\s*,\s*'[^']*'\s*\);", "define( 'CHILD_THEME_URL', '' );"
 Set-Content -LiteralPath $functionsPath -Value $functions -NoNewline
 
 Compress-Archive -LiteralPath $buildDir -DestinationPath $zipPath -Force
